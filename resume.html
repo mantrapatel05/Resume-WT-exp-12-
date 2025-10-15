@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mantra Patel - Web Resume</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #d9f0ea;             
+      --card: #f2f8f6;          
+      --text: #1a1f1d;          
+      --muted: #5b7068;          
+      --accent: #009688;         
+      --accent-light: #26a69a;   
+    }
+
+    body {
+      font-family: "Inconsolata", monospace;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 850px;
+      background: var(--card);
+      margin: 50px 0;
+      border-radius: 16px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 2rem 2.5rem;
+      border: 1px solid rgba(0,150,136,0.2);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 15px;
+      margin-bottom: 25px;
+    }
+
+    header h1 {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 2.3rem;
+      margin-bottom: 0.4rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    section {
+      margin-bottom: 24px;
+      padding: 1rem;
+      background: rgba(0, 150, 136, 0.05);
+      border-radius: 10px;
+      border-left: 3px solid var(--accent-light);
+      transition: 0.3s;
+    }
+
+    section:hover {
+      background: rgba(0, 150, 136, 0.1);
+      transform: scale(1.01);
+    }
+
+    section h2 {
+      color: var(--accent);
+      border-bottom: 1px solid rgba(0,150,136,0.3);
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    p, li {
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      margin-top: 40px;
+      color: var(--muted);
+    }
+
+    .download-btn {
+      display: block;
+      width: fit-content;
+      margin: 30px auto 0;
+      padding: 12px 26px;
+      background-color: var(--accent);
+      color: var(--card);
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .download-btn:hover {
+      background-color: var(--accent-light);
+      transform: scale(1.05);
+    }
+
+    @media print {
+      .download-btn {
+        display: none;
+      }
+      body {
+        background: white;
+        color: black;
+      }
+      .container {
+        box-shadow: none;
+        background: white;
+        border: none;
+      }
+      section {
+        background: transparent;
+        border: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container" id="resumeContent">
+    <header>
+      <h1>Mantra Patel</h1>
+      <p>📧 mantra.patel24@sakec.ac.in | 📞 +91 8200839692 | 🌐 https://github.com/mantrapatel05</p> 
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        Passionate and detail-oriented software developer with a strong foundation in web technologies, clean code, and problem-solving.  
+        Always excited to build meaningful projects that make an impact.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p><strong>B.Tech in Computer Engineering</strong><br>Shah and anchor kuttchi engineering college (2024–2027)</p>
+      <p>Computer Engineering</p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>Languages: C, C++, Python, JavaScript, NodeJS</li>
+        <li>Web: HTML, CSS, JavaScript (Front-End)</li>
+        <li>Tools: Git, GitHub</li>
+        <li>Core: Data Structures & Algorithms, Operating Systems</li>
+        <li>Compeititve Coding: Solved more than 50 problems across all coding platforms</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <p><strong>My Mental Health Website</strong> Web app which is used for helping a person with their mental health</p>
+      <p><strong>Pomodoro Timer</strong> — Focus timer app inspired by Pomofocus.io design</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <p><strong>Participated in 2 hackathons</strong><br></p>
+    </section>
+
+    <footer>
+      <p>Built & Hosted on GitHub Pages</p>
+    </footer>
+
+    <button class="download-btn" onclick="downloadResume()">⬇️ Download as PDF</button>
+  </div>
+
+  <script>
+    function downloadResume() {
+      window.print(); // Use "Save as PDF" in print dialog
+    }
+  </script>
+</body>
+</html>
